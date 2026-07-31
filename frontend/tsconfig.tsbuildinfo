@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/layout.tsx","./src/pages/aichat.tsx","./src/pages/videoparser.tsx","./src/pages/settings/aimodelconfig.tsx","./src/pages/settings/mcpmanager.tsx","./src/pages/settings/skillmanager.tsx","./src/services/api.ts","./src/stores/index.ts"],"version":"5.9.3"}

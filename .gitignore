@@ -1,0 +1,37 @@
+# Rust
+backend-rust/target/
+backend-rust/data/
+backend-rust/sidecar/data/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.backend.log
+.frontend.log
+.sidecar.log
+
+# PIDs
+.pids/
+
+# Env
+.env
+.env.local
